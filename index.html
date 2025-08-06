@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Array Map & Sort</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+      h2 {
+        color: #333;
+      }
+      .result {
+        font-size: 18px;
+        margin-bottom: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Array Mapping and Sorting</h2>
+    <div class="result" id="original"></div>
+    <div class="result" id="mapped"></div>
+    <div class="result" id="ascending"></div>
+    <div class="result" id="descending"></div>
+
+    <script>
+      // Step 1: Create an array
+      const numbers = [4, 1, 7, 2, 9];
+
+      // Step 2: Map each number (e.g., multiply by 3)
+      const mapped = numbers.map((num) => num * 3);
+
+      // Step 3: Sort in ascending order
+      const ascending = [...mapped].sort((a, b) => a - b);
+
+      // Step 4: Sort in descending order
+      const descending = [...mapped].sort((a, b) => b - a);
+
+      // Step 5: Display results
+      document.getElementById("original").innerHTML =
+        "<strong>Original Array:</strong> " + numbers.join(", ");
+      document.getElementById("mapped").innerHTML =
+        "<strong>Mapped Array (×3):</strong> " + mapped.join(", ");
+      document.getElementById("ascending").innerHTML =
+        "<strong>Ascending Order:</strong> " + ascending.join(", ");
+      document.getElementById("descending").innerHTML =
+        "<strong>Descending Order:</strong> " + descending.join(", ");
+    </script>
+  </body>
+</html>
